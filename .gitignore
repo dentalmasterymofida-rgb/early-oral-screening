@@ -1,0 +1,19 @@
+# Secrets and keys — never commit these
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+service_role*
+# Local/temporary files
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.tmp
+# Real patient data exports — never commit
+exports/
+*.csv
+early-detect*.json
